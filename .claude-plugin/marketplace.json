@@ -1,0 +1,5 @@
+{
+  "name": "koyu-teal",
+  "owner": { "name": "yaknfurkan" },
+  "plugins": [{ "name": "koyu-teal", "source": "./" }]
+}
